@@ -1097,12 +1097,17 @@ summary {
   border-top: 1px solid #496578;
 }
 .admission-stats strong {
+  /* inline-flex drops the whitespace between the CMS-wrapped number and the % sign */
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.1em;
   font-size: 3.5rem;
   font-weight: 500;
   line-height: 1.2;
-  letter-spacing: -0.05em;
+  letter-spacing: 0;
 }
-.admission-stats strong span {
+/* Only the trailing % is smaller; the number itself may also be wrapped in a span by the CMS */
+.admission-stats strong > span:last-child {
   font-size: 1.5rem;
 }
 .admission-stats p {
