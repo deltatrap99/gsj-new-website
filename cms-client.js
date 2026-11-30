@@ -124,10 +124,13 @@
       "image":image.asset->{url,"width":metadata.dimensions.width,"height":metadata.dimensions.height}},links[]{code,href}}`;
     const published = '!(_id in path("drafts.**")) && !(_id in path("versions.**"))';
     const query = `{"page":*[_type=="page" && slug==$slug && ${published}][0]{slug,seoTitle,seoDescription,${sections}},
-      "settings":*[_type=="siteSettings" && _id=="site-settings" && ${published}][0]{${sections}}}`;
+      "settings":*[_type=="siteSettings" && _id==$settings && ${published}][0]{${sections}}}`;
     endpoint = new URL(`/v${sanity.apiVersion}/data/query/${sanity.dataset}`, base);
     endpoint.searchParams.set("query", query);
     endpoint.searchParams.set("$slug", JSON.stringify(slug));
+    // The Vietnamese pages (/vi/) read their own header/footer copy.
+    endpoint.searchParams.set("$settings", JSON.stringify(
+      document.documentElement?.lang === "vi" ? "site-settings-vi" : "site-settings"));
     endpoint.searchParams.set("perspective", "published");
   } else {
     endpoint = new URL(

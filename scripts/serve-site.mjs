@@ -52,11 +52,17 @@ const server = http.createServer(async (req, res) => {
       res.writeHead(302, { Location: "https://gsj-website-cms-i5m9t12o.sanity.studio/" });
       return res.end();
     }
+    if (name === "vi") {
+      res.writeHead(301, { Location: "/vi/" });
+      return res.end();
+    }
     if (!name) name = "index.html";
-    if (pages.has(name)) name += ".html";
+    if (name === "vi/") name = "vi/index.html";
+    if (pages.has(name) || pages.has(name.replace(/^vi\//, ""))) name += ".html";
+    const page = name.replace(/^vi\//, "");
     const allowed =
       assets.has(name) ||
-      (name.endsWith(".html") && pages.has(name.slice(0, -5))) ||
+      (page.endsWith(".html") && pages.has(page.slice(0, -5))) ||
       (/^images\//.test(name) &&
         Boolean(types[path.extname(name).toLowerCase()]));
     if (!allowed) {

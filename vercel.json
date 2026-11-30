@@ -1,3 +1,4 @@
 {
-  "crons": [{ "path": "/api/keepalive", "schedule": "0 1 * * *" }]
+  "crons": [{ "path": "/api/keepalive", "schedule": "0 1 * * *" }],
+  "redirects": [{ "source": "/vi", "destination": "/vi/", "permanent": true }]
 }

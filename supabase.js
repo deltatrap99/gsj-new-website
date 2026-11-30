@@ -3,12 +3,16 @@
 (() => {
   const endpoint = "https://vrdnbwdkapxoaglulujw.supabase.co/rest/v1";
   const publishableKey = "sb_publishable_v83UdxeUwHztASgTKdVvxw_uNfiAcIb";
+  const vi = document.documentElement?.lang === "vi";
+  const t = (en, viText) => (vi ? viText : en);
   const value = (form, id) => form.querySelector("#" + id)?.value.trim() || "";
   const forms = {
     contact: {
       table: "contact_submissions",
-      message:
+      message: t(
         "Thank you. Your consultation request has been sent. Our team will contact you to confirm the next step.",
+        "Cảm ơn bạn. Yêu cầu tư vấn đã được gửi. Đội ngũ GSJ sẽ liên hệ để xác nhận bước tiếp theo.",
+      ),
       data: (form) => ({
         full_name: value(form, "contact-name"),
         email: value(form, "contact-email"),
@@ -18,8 +22,10 @@
     },
     question: {
       table: "question_submissions",
-      message:
+      message: t(
         "Thank you. Your question has been sent. Our team will get back to you soon.",
+        "Cảm ơn bạn. Câu hỏi đã được gửi. Đội ngũ GSJ sẽ sớm phản hồi bạn.",
+      ),
       data: (form) => ({
         full_name: value(form, "question-name"),
         email: value(form, "question-email"),
@@ -33,8 +39,10 @@
     },
     mentor: {
       table: "mentor_applications",
-      message:
+      message: t(
         "Application received. Thank you for your interest in mentoring with GSJ. Our team will contact you shortly.",
+        "GSJ đã nhận được đơn đăng ký. Cảm ơn bạn đã quan tâm đến vai trò cố vấn tại GSJ. Đội ngũ GSJ sẽ sớm liên hệ với bạn.",
+      ),
       data: (form) =>
         Object.fromEntries(
           Object.entries({
@@ -70,7 +78,7 @@
       form.dataset.submitting = "true";
       form.setAttribute("aria-busy", "true");
       submit.disabled = true;
-      submit.textContent = "Sending…";
+      submit.textContent = t("Sending…", "Đang gửi…");
       feedback.textContent = "";
       delete feedback.dataset.error;
       const payload = definition.data(form);
@@ -90,11 +98,13 @@
         form.reset();
       } catch {
         feedback.dataset.error = "true";
-        feedback.textContent =
-          "We couldn’t send your message. Your information is still here. Please try again, call 032 732 6655, or email info@gsj.edu.vn.";
+        feedback.textContent = t(
+          "We couldn’t send your message. Your information is still here. Please try again, call 032 732 6655, or email info@gsj.edu.vn.",
+          "Chưa gửi được thông tin. Nội dung bạn nhập vẫn được giữ lại. Vui lòng thử lại, gọi 032 732 6655 hoặc email info@gsj.edu.vn.",
+        );
         const email = document.createElement("a");
         email.className = "form-email-fallback";
-        email.textContent = "Send this enquiry by email";
+        email.textContent = t("Send this enquiry by email", "Gửi nội dung này qua email");
         const subject =
           form.dataset.form === "mentor"
             ? "GSJ mentor application"

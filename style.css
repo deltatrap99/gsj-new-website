@@ -380,6 +380,40 @@ summary {
   gap: 14px;
   align-items: center;
 }
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px;
+  flex-shrink: 0;
+}
+.lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0 8px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: var(--type-label);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease);
+}
+.lang-switch a:hover {
+  color: var(--blue);
+}
+.lang-switch a[aria-current] {
+  background: var(--blue);
+  color: var(--white);
+}
+/* Outfit has no Vietnamese glyphs (U+1EA0-1EF9); Lexend keeps the same geometric feel. */
+:root:lang(vi) {
+  font-family: "Lexend", system-ui, sans-serif;
+}
 .header-cta {
   padding: 10px 16px;
   min-height: 42px;
@@ -3330,5 +3364,37 @@ form {
   }
   details > div {
     display: block !important;
+  }
+}
+/* Phones: show only the language you can switch to, so the CTA and menu still fit. */
+.drawer-lang {
+  margin-left: auto;
+  margin-right: 12px;
+}
+@media (max-width: 559px) {
+  .header-actions .lang-switch {
+    padding: 0;
+  }
+  .header-actions .lang-switch a[aria-current] {
+    display: none;
+  }
+  .header-actions .lang-switch a {
+    min-width: 40px;
+    min-height: 40px;
+    color: var(--blue);
+  }
+}
+/* Narrow phones: the switch moves into the menu drawer. */
+@media (max-width: 389px) {
+  .header-actions .lang-switch {
+    display: none;
+  }
+  :root:lang(vi) .header-cta .material-symbols-outlined {
+    display: none;
+  }
+}
+@media (max-width: 419px) {
+  :root:lang(vi) .header-actions {
+    gap: 6px;
   }
 }
