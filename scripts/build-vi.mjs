@@ -86,9 +86,11 @@ for (const page of pages) {
       );
       return;
     }
-    if (skipText.has(node.nodeName)) return;
-    // Icon ligatures (e.g. "arrow_back") are glyph names, not copy.
-    if (/\bmaterial-symbols-/.test(node.attrs?.find((a) => a.name === "class")?.value || "")) return;
+    // Script/style bodies and icon ligatures (e.g. "arrow_back") are not copy, but their
+    // attributes (script src!) still need rewriting, so only their children are skipped.
+    const noCopy =
+      skipText.has(node.nodeName) ||
+      /\bmaterial-symbols-/.test(node.attrs?.find((a) => a.name === "class")?.value || "");
     const loc = node.sourceCodeLocation;
     if (node.attrs && loc?.attrs) {
       if (node.nodeName === "html" && attr(node, "lang")) setAttr(node, "lang", "vi");
@@ -149,6 +151,7 @@ for (const page of pages) {
         inCms = true;
       }
     }
+    if (noCopy) return;
     for (const child of node.childNodes || []) walk(child, inCms);
     if (node.content) walk(node.content, inCms); // <template>
   };
@@ -175,6 +178,9 @@ for (const page of pages) {
     const file = match[1] === "/" ? "index.html" : match[1] === "/vi/" ? "vi/index.html" : decodeURIComponent(match[1].slice(1));
     await access(file).catch(() => problems.push(`vi/${page}: missing ${match[1]}`));
   }
+  for (const match of out.matchAll(/\s(?:href|src|poster|action)="([^"]*)"/g))
+    if (!/^(?:[a-z][a-z0-9+.-]*:|\/|#)/i.test(match[1]))
+      problems.push(`vi/${page}: relative URL ${match[1]} would resolve under /vi/`);
   if (!/<html lang="vi">/.test(out)) problems.push(`vi/${page}: lang is not vi`);
   if (check) {
     const current = await readFile("vi/" + page, "utf8").catch(() => "");
