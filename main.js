@@ -230,6 +230,22 @@ document.addEventListener("DOMContentLoaded", () => {
     counters.forEach((counter) => counterObserver.observe(counter));
   }
 
+  // Parent feedback videos: one embedded player, switched by buttons.
+  const videoFrame = document.querySelector(".parent-video-frame iframe");
+  const videoSwitches = [...document.querySelectorAll("[data-video-id]")];
+  for (const button of videoSwitches) {
+    button.addEventListener("click", () => {
+      const id = button.dataset.videoId;
+      if (!videoFrame || !/^[\w-]+$/.test(id)) return;
+      videoFrame.src = `https://drive.google.com/file/d/${id}/preview`;
+      for (const other of videoSwitches) {
+        const active = other === button;
+        other.classList.toggle("is-active", active);
+        other.setAttribute("aria-pressed", String(active));
+      }
+    });
+  }
+
   // Native scrolling preserves touch, trackpad, keyboard and screen-reader access.
   const carousel = document.querySelector(".story-carousel");
   const previous = document.querySelector("[data-carousel-prev]");
