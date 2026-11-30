@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Câu hỏi thường gặp | GSJ - Global Scholars Journey</title>
+    <meta
+      name="description"
+      content="Giải đáp về chương trình, cố vấn, dự án nghiên cứu, cuộc thi và du học tại GSJ."
+    />
+    <meta name="theme-color" content="#0f4c81" />
+    <link rel="icon" href="/images/gsj_logo_new.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+      rel="stylesheet"
+    />
+    <link rel="alternate" hreflang="en" href="https://gsj.edu.vn/questions.html" />
+    <link rel="alternate" hreflang="vi" href="https://gsj.edu.vn/vi/questions.html" />
+    <link rel="stylesheet" href="/style.css?v=20261130-vi" />
+    <script src="main.js?v=20261130-vi" defer=""></script>
+    <script src="supabase.js?v=20261130-vi" defer=""></script>
+    <script data-gsj-cms="" src="cms-config.js?v=20261031-sanity" defer=""></script>
+    <script data-gsj-cms="" src="cms-client.js?v=20261130-vi" defer=""></script>
+  </head>
+  <body data-cms-page="vi-questions">
+    <a class="skip-link" href="#main">Bỏ qua đến nội dung</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a
+          class="brand"
+          href="/vi/"
+          aria-label="Trang chủ GSJ"
+          data-cms-link="header.l1"
+          ><img
+            src="/images/optimized/gsj_logo_new.webp"
+            alt="GSJ"
+            class=""
+            width="332"
+            height="160"
+            fetchpriority="high"
+            decoding="async"
+            data-cms-image="header.i1"
+          /></a
+        >
+        <nav class="desktop-nav" aria-label="Menu chính">
+          <a
+            href="/vi/about.html"
+            data-cms-text="header.t2"
+            data-cms-link="header.l2"
+            >Về chúng tôi</a
+          ><a
+            href="/vi/services.html"
+            data-cms-text="header.t3"
+            data-cms-link="header.l3"
+            >Chương trình</a
+          ><a
+            href="/vi/study-abroad.html"
+            data-cms-text="header.t4"
+            data-cms-link="header.l4"
+            >Du học</a
+          ><a
+            href="/vi/research.html"
+            data-cms-text="header.t5"
+            data-cms-link="header.l5"
+            >Nghiên cứu</a
+          ><a
+            href="/vi/become-mentor.html"
+            data-cms-text="header.t6"
+            data-cms-link="header.l6"
+            >Trở thành cố vấn</a
+          ><a
+            href="/vi/student-stories.html"
+            data-cms-text="header.t7"
+            data-cms-link="header.l7"
+            >Câu chuyện học viên</a
+          >
+        </nav>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <a href="/questions.html" lang="en" hreflang="en" data-lang="en">EN</a>
+            <a href="/vi/questions.html" lang="vi" hreflang="vi" data-lang="vi" aria-current="true">VI</a>
+          </div>
+          <a
+            href="/vi/contact.html"
+            class="button button-primary header-cta"
+            data-cms-link="header.l8"
+          >
+            <span data-cms-wrap="true" data-cms-text="header.t8"
+              >Liên hệ tư vấn</span
+            >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >north_east</span
+            ></a
+          ><button
+            class="menu-toggle icon-button"
+            aria-label="Mở menu"
+            aria-expanded="false"
+            aria-controls="site-menu"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >menu</span
+            >
+          </button>
+        </div>
+      </div>
+      <div class="reading-progress" aria-hidden="true"></div>
+    </header>
+    <dialog id="site-menu" class="menu-drawer" aria-labelledby="menu-title">
+      <div class="drawer-top">
+        <p id="menu-title" class="eyebrow" data-cms-text="drawer.t1">CHƯƠNG MỚI CỦA BẠN</p>
+        <div class="lang-switch drawer-lang" role="group" aria-label="Language">
+          <a href="/questions.html" lang="en" hreflang="en" data-lang="en">EN</a>
+          <a href="/vi/questions.html" lang="vi" hreflang="vi" data-lang="vi" aria-current="true">VI</a>
+        </div>
+        <button
+          class="menu-close icon-button"
+          aria-label="Đóng menu"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >close</span
+          >
+        </button>
+      </div>
+      <nav aria-label="Menu bên">
+        <a href="/vi/about.html" data-cms-link="drawer.l1"
+          ><span class="menu-number">01</span
+          ><span data-cms-text="drawer.t2">Về chúng tôi</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/services.html" data-cms-link="drawer.l2"
+          ><span class="menu-number">02</span
+          ><span data-cms-text="drawer.t3">Chương trình</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/study-abroad.html" data-cms-link="drawer.l3"
+          ><span class="menu-number">03</span
+          ><span data-cms-text="drawer.t4">Du học</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/research.html" data-cms-link="drawer.l4"
+          ><span class="menu-number">04</span
+          ><span data-cms-text="drawer.t5">Nghiên cứu</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/become-mentor.html" data-cms-link="drawer.l5"
+          ><span class="menu-number">05</span
+          ><span data-cms-text="drawer.t6">Trở thành cố vấn</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/student-stories.html" data-cms-link="drawer.l6"
+          ><span class="menu-number">06</span
+          ><span data-cms-text="drawer.t7">Câu chuyện học viên</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        >
+      </nav>
+      <div class="drawer-bottom">
+        <a
+          class="button button-primary"
+          href="/vi/contact.html?program=study-abroad"
+          data-cms-link="drawer.l7"
+        >
+          <span data-cms-wrap="true" data-cms-text="drawer.t8"
+            >Đặt lịch tư vấn</span
+          >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >arrow_forward</span
+          ></a
+        ><a href="/vi/questions.html" class="text-link" data-cms-link="drawer.l8">
+          <span data-cms-wrap="true" data-cms-text="drawer.t9"
+            >Câu hỏi thường gặp</span
+          >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >arrow_forward</span
+          ></a
+        ><a
+          href="tel:0327326655"
+          data-cms-text="drawer.t10"
+          data-cms-link="drawer.l9"
+          >032 732 6655</a
+        ><a
+          href="mailto:info@gsj.edu.vn"
+          data-cms-text="drawer.t11"
+          data-cms-link="drawer.l10"
+          >info@gsj.edu.vn</a
+        ><span class="small" data-cms-text="drawer.t12"
+          >Hà Nội · TP. Hồ Chí Minh · Đà Nẵng</span
+        >
+      </div>
+    </dialog>
+    <main id="main" tabindex="-1">
+      <section class="text-hero">
+        <div class="container">
+          <p data-cms-text="section1.t5" class="eyebrow">CHÚNG TÔI LUÔN SẴN SÀNG LẮNG NGHE</p>
+          <h1>
+            <span data-cms-text="section1.t6" data-cms-wrap="true">Bạn vẫn đang băn khoăn</span>
+            <br /><em data-cms-text="section1.t7">liệu chương trình có phù hợp?</em>
+          </h1>
+          <p data-cms-text="section1.t8">Bắt đầu hành trình nghiên cứu khoa học là một quyết định quan trọng. Dù bạn còn băn khoăn về thời gian tham gia, cách lựa chọn chủ đề hay tìm kiếm cố vấn phù hợp, hãy chia sẻ những điều bạn đang quan tâm. GSJ luôn sẵn sàng tư vấn và hỗ trợ bạn!</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container faq-layout">
+          <aside>
+            <p data-cms-text="section2.t25" class="eyebrow">GSJ LUÔN SẴN SÀNG HỖ TRỢ</p>
+            <h2 data-cms-text="section2.t26">Những băn khoăn thường gặp</h2>
+            <div class="concern-list">
+              <div>
+                <h3 data-cms-text="section2.t27">“Liệu tôi có đủ thời gian tham gia?”</h3>
+                <p data-cms-text="section2.t28">Phần lớn học sinh của GSJ đều tham gia nghiên cứu song song với chương trình học THPT. Các cố vấn sẽ giúp bạn xây dựng lịch trình phù hợp với khả năng và thời gian của mình, thông thường chỉ cần dành khoảng 3-5 giờ mỗi tuần.</p>
+              </div>
+              <div>
+                <h3 data-cms-text="section2.t29">“Tôi chưa biết nên nghiên cứu chủ đề gì.”</h3>
+                <p data-cms-text="section2.t30">Điều này hoàn toàn bình thường! Giai đoạn đầu của chương trình sẽ tập trung vào việc khám phá sở thích, tìm kiếm ý tưởng và cùng cố vấn lựa chọn một chủ đề nghiên cứu độc đáo, phù hợp với bản thân.</p>
+              </div>
+              <div>
+                <h3 data-cms-text="section2.t31">“Khả năng tiếng Anh của tôi có đủ tốt không?”</h3>
+                <p data-cms-text="section2.t32">GSJ chào đón học sinh với nhiều trình độ và nền tảng khác nhau. Cố vấn không chỉ hỗ trợ bạn trong quá trình nghiên cứu mà còn giúp bạn phát triển kỹ năng viết học thuật và giao tiếp bằng tiếng Anh.</p>
+              </div>
+            </div>
+            <a class="button button-primary" href="#question-form">
+              <span data-cms-text="section2.t33" data-cms-wrap="true">Đặt câu hỏi cho GSJ</span>
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >arrow_forward</span
+              ></a
+            >
+          </aside>
+          <div class="faq-list">
+            <h2 data-cms-text="section2.t34" class="faq-heading">Câu hỏi thường gặp</h2>
+            <details>
+              <summary>
+                <span class="faq-number">01</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t5"
+                  >Chương trình Nghiên cứu Khoa học của GSJ là gì?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <p data-cms-text="section2.t6">Chương trình Nghiên cứu Khoa học của GSJ hướng dẫn học sinh THPT thực hiện dự án nghiên cứu trong lĩnh vực mình lựa chọn, từ xây dựng câu hỏi nghiên cứu đến trình bày kết quả tại các cuộc thi khoa học trong nước và quốc tế.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="faq-number">02</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t7"
+                  >Những ai có thể đăng ký tham gia các chương trình của GSJ?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <p data-cms-text="section2.t35">Các chương trình của GSJ dành cho học sinh từ lớp 8 đến lớp 12 có tinh thần ham học hỏi, chủ động và mong muốn khám phá lĩnh vực nghiên cứu khoa học, kinh doanh hoặc định hướng du học.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="faq-number">03</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t9"
+                  >GSJ hỗ trợ nghiên cứu trong những lĩnh vực nào?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <p data-cms-text="section2.t36">Học sinh có thể thực hiện các dự án nghiên cứu thuộc nhiều lĩnh vực như Khoa học Tự nhiên, Công nghệ và Kỹ thuật, Khoa học Xã hội, Kinh doanh và Tài chính.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="faq-number">04</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t11"
+                  >Một dự án nghiên cứu khoa học thường kéo dài bao lâu?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <p data-cms-text="section2.t37">Phần lớn các dự án nghiên cứu kéo dài từ 5-6 tháng, với các buổi hướng dẫn hằng tuần cùng cố vấn chuyên môn và trợ giảng đồng hành trong suốt quá trình thực hiện.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="faq-number">05</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t13"
+                  >Học sinh có được làm việc trực tiếp với các nhà nghiên cứu hoặc nhà khoa học không?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <p data-cms-text="section2.t38">Có. Mỗi học sinh sẽ được kết nối với một cố vấn có chuyên môn và kinh nghiệm học thuật hoặc thực tiễn phù hợp với lĩnh vực nghiên cứu của mình.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="faq-number">06</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t15"
+                  >GSJ có cung cấp dịch vụ tư vấn du học không?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <p data-cms-text="section2.t16">Có. GSJ cung cấp dịch vụ tư vấn du học theo lộ trình cá nhân hóa, hỗ trợ học sinh xây dựng hồ sơ, viết bài luận, lựa chọn trường đại học và chuẩn bị hồ sơ ứng tuyển.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="faq-number">07</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t17"
+                  >Học sinh có thể tham gia những cuộc thi nào thông qua GSJ?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <div class="faq-answer">
+                <p data-cms-text="section2.t39">GSJ hỗ trợ học sinh chuẩn bị và tham gia nhiều cuộc thi trong nước và quốc tế, bao gồm:</p>
+                <ul>
+                  <li data-cms-text="section2.t40">Các kỳ thi Olympic học thuật: IBO, BBO, JCCO, UKChO và nhiều kỳ thi khác.</li>
+                  <li data-cms-text="section2.t41">Các cuộc thi Khoa học và Kỹ thuật: Các cuộc thi nghiên cứu khoa học cấp quốc gia và quốc tế.</li>
+                  <li data-cms-text="section2.t42">Các cuộc thi Sáng tạo, STEM và Công nghệ: SVIIF, iENA, iCAN, AI-JAM US, INTARG, INOVA Croatia, INNOVERSE và iWISE.</li>
+                  <li data-cms-text="section2.t43">Các cuộc thi học thuật chuyên ngành: Các cuộc thi thuộc nhiều lĩnh vực khoa học và học thuật khác nhau.</li>
+                </ul>
+              </div>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="faq-number">08</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t19"
+                  >GSJ có tổ chức trại hè hoặc các chương trình quốc tế không?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <p data-cms-text="section2.t44">Có. GSJ tổ chức các trại hè và chương trình khám phá nghề nghiệp quốc tế tại những quốc gia như Singapore, Úc và Mỹ, giúp học sinh mở rộng hiểu biết học thuật và kết nối với bạn bè, chuyên gia trên toàn thế giới.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="faq-number">09</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t21"
+                  >GSJ xây dựng lộ trình học tập cá nhân hóa cho từng học sinh như thế nào?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <p data-cms-text="section2.t22">GSJ thiết kế lộ trình học tập riêng dựa trên thế mạnh, sở thích và mục tiêu của từng học sinh, đảm bảo các em nhận được sự hướng dẫn phù hợp và thiết thực với định hướng phát triển của bản thân.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="faq-number">10</span>
+                <span data-cms-wrap="true" data-cms-text="section2.t23"
+                  >Làm thế nào để bắt đầu tham gia chương trình tại GSJ?</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >add</span
+                >
+              </summary>
+              <div class="prose">
+                <p data-cms-text="section2.t45">Phụ huynh và học sinh có thể liên hệ với đội ngũ GSJ thông qua website hoặc các kênh liên hệ trực tiếp để đặt lịch tư vấn 1:1. Đội ngũ tư vấn sẽ hỗ trợ lựa chọn chương trình phù hợp nhất với nhu cầu và định hướng của học sinh.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="section pale">
+        <div class="container form-layout">
+          <div class="form-intro">
+            <p data-cms-text="section3.t17" class="eyebrow">BẠN VẪN CÒN BĂN KHOĂN?</p>
+            <h2 data-cms-text="section3.t18">Chia sẻ những băn khoăn<br />của bạn.</h2>
+            <p data-cms-text="section3.t19">Hãy cùng giải đáp những thắc mắc trước khi bạn đăng ký tham gia.</p>
+          </div>
+          <div class="form-panel">
+            <form id="question-form" data-form="question">
+              <p class="small form-required" data-cms-text="section3.t4">Các mục có dấu * là bắt buộc.</p>
+              <div class="form-row">
+                <div class="field">
+                  <label for="question-name">
+                    <span data-cms-wrap="true" data-cms-text="section3.t5"
+                      >Họ và tên</span
+                    >
+                    <span aria-hidden="true">*</span></label
+                  ><input
+                    id="question-name"
+                    name="question-name"
+                    type="text"
+                    required=""
+                    placeholder="Nhập họ và tên của bạn"
+                  />
+                </div>
+                <div class="field">
+                  <label for="question-email">
+                    <span data-cms-wrap="true" data-cms-text="section3.t6"
+                      >Email</span
+                    >
+                    <span aria-hidden="true">*</span></label
+                  ><input
+                    id="question-email"
+                    name="question-email"
+                    type="email"
+                    required=""
+                    autocomplete="email"
+                    placeholder="Nhập email của bạn"
+                  />
+                </div>
+              </div>
+              <div class="field">
+                <label for="question-concern" data-cms-text="section3.t7"
+                  >Điều bạn băn khoăn nhất là gì?</label
+                ><select id="question-concern" name="question-concern">
+                  <option data-cms-text="section3.t20" value="">Chọn vấn đề bạn đang quan tâm...</option>
+                  <option data-cms-text="section3.t21" value="Time commitment">Tôi lo lắng về thời gian tham gia chương trình.</option>
+                  <option data-cms-text="section3.t22" value="Choosing a research topic">Tôi chưa biết nên lựa chọn chủ đề nghiên cứu nào.</option>
+                  <option data-cms-text="section3.t23" value="Skills and preparation">Tôi không chắc mình có đủ kỹ năng cần thiết.</option>
+                  <option data-cms-text="section3.t24" value="Program costs">Tôi có thắc mắc về chi phí chương trình.</option>
+                  <option data-cms-text="section3.t25" value="Something else">Tôi có băn khoăn khác...</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="question-message">
+                  <span data-cms-wrap="true" data-cms-text="section3.t15"
+                    >Chia sẻ thêm về tình hình của bạn</span
+                  >
+                  <span aria-hidden="true">*</span></label
+                ><textarea
+                  id="question-message"
+                  name="question-message"
+                  rows="4"
+                  required=""
+                  placeholder="Ví dụ: Tôi hiện đang học lớp 11 và theo học 3 môn AP. Tôi rất yêu thích Sinh học nhưng không chắc mình có đủ thời gian để tham gia một dự án nghiên cứu kéo dài 12 tuần..."
+                ></textarea>
+              </div>
+              <button class="button button-primary" type="submit">
+                <span data-cms-text="section3.t26" data-cms-wrap="true">Nhận tư vấn từ chuyên gia</span>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >arrow_forward</span
+                >
+              </button>
+              <p class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a class="footer-logo" href="/vi/" data-cms-link="footer.l1"
+              ><img
+                src="/images/optimized/gsj_logo_new.webp"
+                alt="GSJ - Global Scholars Journey"
+                class=""
+                width="332"
+                height="160"
+                loading="lazy"
+                decoding="async"
+                data-cms-image="footer.i1"
+            /></a>
+            <h2 data-cms-text="footer.t1">Tiềm năng của bạn.<br />Một thế giới cơ hội.</h2>
+            <p data-cms-text="footer.t2">Đồng hành cùng thế hệ trẻ trên hành trình<br />trở thành công dân toàn cầu.</p>
+            <a
+              href="mailto:info@gsj.edu.vn"
+              data-cms-text="footer.t3"
+              data-cms-link="footer.l2"
+              >info@gsj.edu.vn</a
+            ><a
+              href="tel:0327326655"
+              data-cms-text="footer.t4"
+              data-cms-link="footer.l3"
+              >032 732 6655</a
+            >
+          </div>
+          <div class="footer-links">
+            <h3 data-cms-text="footer.t5">Khám phá GSJ</h3>
+            <a
+              href="/vi/about.html"
+              data-cms-text="footer.t6"
+              data-cms-link="footer.l4"
+              >Về chúng tôi</a
+            ><a
+              href="/vi/services.html"
+              data-cms-text="footer.t7"
+              data-cms-link="footer.l5"
+              >Chương trình</a
+            ><a
+              href="/vi/study-abroad.html"
+              data-cms-text="footer.t8"
+              data-cms-link="footer.l6"
+              >Du học</a
+            ><a
+              href="/vi/research.html"
+              data-cms-text="footer.t9"
+              data-cms-link="footer.l7"
+              >Nghiên cứu</a
+            ><a
+              href="/vi/become-mentor.html"
+              data-cms-text="footer.t10"
+              data-cms-link="footer.l8"
+              >Trở thành cố vấn</a
+            ><a
+              href="/vi/student-stories.html"
+              data-cms-text="footer.t11"
+              data-cms-link="footer.l9"
+              >Câu chuyện học viên</a
+            >
+          </div>
+          <div class="footer-links">
+            <h3 data-cms-text="footer.t29">Chương trình</h3>
+            <a data-cms-link="footer.l16" data-cms-text="footer.t30" href="/vi/study-abroad.html">Tư vấn du học GSJ</a>
+            <a data-cms-link="footer.l17" data-cms-text="footer.t31" href="/vi/research.html">Nghiên cứu khoa học chuyên sâu</a>
+            <a data-cms-link="footer.l18" data-cms-text="footer.t32" href="/vi/services.html#business">Huấn luyện &amp; đào tạo Kinh doanh - Khởi nghiệp</a>
+            <a data-cms-link="footer.l19" data-cms-text="footer.t33" href="/vi/contact.html#consultation">Đăng ký ngay</a>
+          </div>
+          <div class="footer-links">
+            <h3 data-cms-text="footer.t12">Kết nối với GSJ</h3>
+            <a
+              href="/vi/contact.html"
+              data-cms-text="footer.t13"
+              data-cms-link="footer.l10"
+              >Đặt lịch tư vấn</a
+            ><a
+              href="/vi/questions.html"
+              data-cms-text="footer.t14"
+              data-cms-link="footer.l11"
+              >Câu hỏi &amp; hỗ trợ</a
+            ><a
+              href="https://www.facebook.com/hocvienkhoahocgsj"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cms-text="footer.t15"
+              data-cms-link="footer.l12"
+              >Facebook ↗</a
+            ><a
+              href="https://www.tiktok.com/@gsj.education"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cms-text="footer.t16"
+              data-cms-link="footer.l13"
+              >TikTok ↗</a
+            ><a
+              href="https://www.youtube.com/@gsj-hocviensangtaokhoahoc"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cms-text="footer.t17"
+              data-cms-link="footer.l14"
+              >YouTube ↗</a
+            >
+          </div>
+        </div>
+        <div class="footer-offices">
+          <div>
+            <h3 data-cms-text="footer.t18">Hà Nội - Trụ sở</h3>
+            <p data-cms-text="footer.t19">Toà A, Imperia Garden, 203 Nguyễn Huy Tưởng, Thanh Xuân, Hà Nội</p>
+          </div>
+          <div>
+            <h3 data-cms-text="footer.t20">Hà Nội - Địa chỉ 2</h3>
+            <p data-cms-text="footer.t21">Nguyệt Quế 25-08, Vinhomes Harmony, Phúc Đồng, Long Biên, Hà Nội.</p>
+          </div>
+          <div>
+            <h3 data-cms-text="footer.t22">Văn phòng đại diện TP. Hồ Chí Minh</h3>
+            <p data-cms-text="footer.t23">36D Lương Định Của, Phường An Khánh, TP. Thủ Đức, TP. Hồ Chí Minh.</p>
+          </div>
+          <div>
+            <h3 data-cms-text="footer.t24">Văn phòng đại diện TP. Đà Nẵng</h3>
+            <p data-cms-text="footer.t25">89-91 Đoàn Hữu Trưng, An Khê, Đà Nẵng.</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span data-cms-text="footer.t26"
+            >© 2026 GSJ. Bảo lưu mọi quyền.</span
+          ><a
+            href="/vi/terms.html"
+            data-cms-text="footer.t27"
+            data-cms-link="footer.l15"
+            >Điều khoản dịch vụ</a
+          ><span data-cms-text="footer.t28">Global Scholars Journey</span>
+        </div>
+      </div>
+    </footer>
+    <button class="back-top icon-button" aria-label="Lên đầu trang">
+      <span class="material-symbols-outlined" aria-hidden="true"
+        >arrow_upward</span
+      >
+    </button>
+    <div
+      id="form-status"
+      class="form-status"
+      role="status"
+      aria-live="polite"
+      hidden=""
+    ></div>
+  </body>
+</html>

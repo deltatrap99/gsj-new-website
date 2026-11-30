@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Đặt lịch tư vấn | GSJ - Global Scholars Journey</title>
+    <meta
+      name="description"
+      content="Liên hệ GSJ tại Hà Nội, TP. Hồ Chí Minh và Đà Nẵng để được tư vấn học thuật và định hướng đại học cá nhân hóa."
+    />
+    <meta name="theme-color" content="#0f4c81" />
+    <link rel="icon" href="/images/gsj_logo_new.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+      rel="stylesheet"
+    />
+    <link rel="alternate" hreflang="en" href="https://gsj.edu.vn/contact.html" />
+    <link rel="alternate" hreflang="vi" href="https://gsj.edu.vn/vi/contact.html" />
+    <link rel="stylesheet" href="/style.css?v=20261130-vi" />
+    <script src="main.js?v=20261130-vi" defer=""></script>
+    <script src="supabase.js?v=20261130-vi" defer=""></script>
+    <script data-gsj-cms="" src="cms-config.js?v=20261031-sanity" defer=""></script>
+    <script data-gsj-cms="" src="cms-client.js?v=20261130-vi" defer=""></script>
+  </head>
+  <body data-cms-page="vi-contact">
+    <a class="skip-link" href="#main">Bỏ qua đến nội dung</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a
+          class="brand"
+          href="/vi/"
+          aria-label="Trang chủ GSJ"
+          data-cms-link="header.l1"
+          ><img
+            src="/images/optimized/gsj_logo_new.webp"
+            alt="GSJ"
+            class=""
+            width="332"
+            height="160"
+            fetchpriority="high"
+            decoding="async"
+            data-cms-image="header.i1"
+          /></a
+        >
+        <nav class="desktop-nav" aria-label="Menu chính">
+          <a
+            href="/vi/about.html"
+            data-cms-text="header.t2"
+            data-cms-link="header.l2"
+            >Về chúng tôi</a
+          ><a
+            href="/vi/services.html"
+            data-cms-text="header.t3"
+            data-cms-link="header.l3"
+            >Chương trình</a
+          ><a
+            href="/vi/study-abroad.html"
+            data-cms-text="header.t4"
+            data-cms-link="header.l4"
+            >Du học</a
+          ><a
+            href="/vi/research.html"
+            data-cms-text="header.t5"
+            data-cms-link="header.l5"
+            >Nghiên cứu</a
+          ><a
+            href="/vi/become-mentor.html"
+            data-cms-text="header.t6"
+            data-cms-link="header.l6"
+            >Trở thành cố vấn</a
+          ><a
+            href="/vi/student-stories.html"
+            data-cms-text="header.t7"
+            data-cms-link="header.l7"
+            >Câu chuyện học viên</a
+          >
+        </nav>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <a href="/contact.html" lang="en" hreflang="en" data-lang="en">EN</a>
+            <a href="/vi/contact.html" lang="vi" hreflang="vi" data-lang="vi" aria-current="true">VI</a>
+          </div>
+          <a
+            href="/vi/contact.html"
+            class="button button-primary header-cta"
+            data-cms-link="header.l8"
+          >
+            <span data-cms-wrap="true" data-cms-text="header.t8"
+              >Liên hệ tư vấn</span
+            >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >north_east</span
+            ></a
+          ><button
+            class="menu-toggle icon-button"
+            aria-label="Mở menu"
+            aria-expanded="false"
+            aria-controls="site-menu"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true"
+              >menu</span
+            >
+          </button>
+        </div>
+      </div>
+      <div class="reading-progress" aria-hidden="true"></div>
+    </header>
+    <dialog id="site-menu" class="menu-drawer" aria-labelledby="menu-title">
+      <div class="drawer-top">
+        <p id="menu-title" class="eyebrow" data-cms-text="drawer.t1">CHƯƠNG MỚI CỦA BẠN</p>
+        <div class="lang-switch drawer-lang" role="group" aria-label="Language">
+          <a href="/contact.html" lang="en" hreflang="en" data-lang="en">EN</a>
+          <a href="/vi/contact.html" lang="vi" hreflang="vi" data-lang="vi" aria-current="true">VI</a>
+        </div>
+        <button
+          class="menu-close icon-button"
+          aria-label="Đóng menu"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >close</span
+          >
+        </button>
+      </div>
+      <nav aria-label="Menu bên">
+        <a href="/vi/about.html" data-cms-link="drawer.l1"
+          ><span class="menu-number">01</span
+          ><span data-cms-text="drawer.t2">Về chúng tôi</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/services.html" data-cms-link="drawer.l2"
+          ><span class="menu-number">02</span
+          ><span data-cms-text="drawer.t3">Chương trình</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/study-abroad.html" data-cms-link="drawer.l3"
+          ><span class="menu-number">03</span
+          ><span data-cms-text="drawer.t4">Du học</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/research.html" data-cms-link="drawer.l4"
+          ><span class="menu-number">04</span
+          ><span data-cms-text="drawer.t5">Nghiên cứu</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/become-mentor.html" data-cms-link="drawer.l5"
+          ><span class="menu-number">05</span
+          ><span data-cms-text="drawer.t6">Trở thành cố vấn</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        ><a href="/vi/student-stories.html" data-cms-link="drawer.l6"
+          ><span class="menu-number">06</span
+          ><span data-cms-text="drawer.t7">Câu chuyện học viên</span
+          ><span class="material-symbols-outlined" aria-hidden="true"
+            >north_east</span
+          ></a
+        >
+      </nav>
+      <div class="drawer-bottom">
+        <a
+          class="button button-primary"
+          href="/vi/contact.html?program=study-abroad"
+          data-cms-link="drawer.l7"
+        >
+          <span data-cms-wrap="true" data-cms-text="drawer.t8"
+            >Đặt lịch tư vấn</span
+          >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >arrow_forward</span
+          ></a
+        ><a href="/vi/questions.html" class="text-link" data-cms-link="drawer.l8">
+          <span data-cms-wrap="true" data-cms-text="drawer.t9"
+            >Câu hỏi thường gặp</span
+          >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >arrow_forward</span
+          ></a
+        ><a
+          href="tel:0327326655"
+          data-cms-text="drawer.t10"
+          data-cms-link="drawer.l9"
+          >032 732 6655</a
+        ><a
+          href="mailto:info@gsj.edu.vn"
+          data-cms-text="drawer.t11"
+          data-cms-link="drawer.l10"
+          >info@gsj.edu.vn</a
+        ><span class="small" data-cms-text="drawer.t12"
+          >Hà Nội · TP. Hồ Chí Minh · Đà Nẵng</span
+        >
+      </div>
+    </dialog>
+    <main id="main" tabindex="-1">
+      <section class="text-hero">
+        <div class="container">
+          <p data-cms-text="section1.t5" class="eyebrow">LIÊN HỆ GSJ</p>
+          <h1>
+            <span data-cms-text="section1.t6" data-cms-wrap="true">Kết nối và trao đổi</span>
+            <br /><em data-cms-text="section1.t7">cùng GSJ</em>
+          </h1>
+          <p data-cms-text="section1.t8">Bạn có thắc mắc hoặc cần tư vấn về học thuật và nghiên cứu khoa học? Đội ngũ chuyên gia của GSJ luôn sẵn sàng hỗ trợ, giải đáp thắc mắc và đồng hành cùng bạn trong suốt hành trình học tập, nghiên cứu và phát triển học thuật.</p>
+        </div>
+      </section>
+      <section class="section" id="consultation">
+        <div class="container form-layout">
+          <div class="form-intro">
+            <p data-cms-text="section2.t31" class="eyebrow">CHÚNG TÔI LUÔN SẴN SÀNG HỖ TRỢ BẠN</p>
+            <h2 data-cms-text="section2.t32">Liên hệ với đội ngũ<br />tư vấn GSJ</h2>
+            <p data-cms-text="section2.t33">Dù bạn là học sinh, sinh viên, phụ huynh hay nhà giáo dục, đội ngũ GSJ luôn sẵn sàng giải đáp mọi thắc mắc, cung cấp thông tin và hỗ trợ tư vấn học thuật, nghiên cứu khoa học phù hợp với nhu cầu của bạn.</p>
+            <div class="contact-methods">
+              <a href="tel:0327326655" data-cms-link="section2.l1"
+                ><span class="material-symbols-outlined" aria-hidden="true"
+                  >call</span
+                ><span
+                  ><small data-cms-text="section2.t5">HOTLINE TƯ VẤN</small>
+                  <span data-cms-wrap="true" data-cms-text="section2.t4"
+                    >032 732 6655</span
+                  > </span
+                ><span class="material-symbols-outlined" aria-hidden="true"
+                  >north_east</span
+                ></a
+              ><a href="mailto:info@gsj.edu.vn" data-cms-link="section2.l2"
+                ><span class="material-symbols-outlined" aria-hidden="true"
+                  >mail</span
+                ><span
+                  ><small data-cms-text="section2.t7">EMAIL LIÊN HỆ</small>
+                  <span data-cms-wrap="true" data-cms-text="section2.t6"
+                    >info@gsj.edu.vn</span
+                  > </span
+                ><span class="material-symbols-outlined" aria-hidden="true"
+                  >north_east</span
+                ></a
+              >
+            </div>
+            <p class="small" data-cms-text="section2.t8">Muốn được gọi lại? Hãy ghi ngày giờ thuận tiện trong lời nhắn, đội ngũ GSJ sẽ liên hệ để xác nhận.</p>
+          </div>
+          <div class="form-panel">
+            <form id="contact-form" data-form="contact">
+              <p class="small form-required" data-cms-text="section2.t9">Các mục có dấu * là bắt buộc.</p>
+              <div class="form-row">
+                <div class="field">
+                  <label for="contact-name">
+                    <span data-cms-wrap="true" data-cms-text="section2.t10"
+                      >Họ và tên</span
+                    >
+                    <span aria-hidden="true">*</span></label
+                  ><input
+                    id="contact-name"
+                    name="contact-name"
+                    type="text"
+                    required=""
+                  />
+                </div>
+                <div class="field">
+                  <label for="contact-email">
+                    <span data-cms-wrap="true" data-cms-text="section2.t11"
+                      >Email</span
+                    >
+                    <span aria-hidden="true">*</span></label
+                  ><input
+                    id="contact-email"
+                    name="contact-email"
+                    type="email"
+                    required=""
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+              <div class="field">
+                <label for="contact-subject">
+                  <span data-cms-wrap="true" data-cms-text="section2.t12"
+                    >Chủ đề tư vấn</span
+                  >
+                  <span aria-hidden="true">*</span></label
+                ><select
+                  id="contact-subject"
+                  name="contact-subject"
+                  required=""
+                >
+                  <option value="" data-cms-text="section2.t13">Chọn một phương án</option>
+                  <option value="study-abroad" data-cms-text="section2.t14">Tư vấn du học GSJ</option>
+                  <option value="research" data-cms-text="section2.t15">Nghiên cứu khoa học chuyên sâu</option>
+                  <option value="business" data-cms-text="section2.t16">Huấn luyện &amp; đào tạo Kinh doanh - Khởi nghiệp</option>
+                  <option value="internship" data-cms-text="section2.t17">Thực tập Internship chuyên sâu ngành nghề</option>
+                  <option value="competition" data-cms-text="section2.t18">Mentor các cuộc thi quốc tế</option>
+                  <option value="career-camp" data-cms-text="section2.t19">Hướng nghiệp trong nước &amp; quốc tế</option>
+                  <option value="exam-prep" data-cms-text="section2.t20">Ôn luyện các kỳ thi chuẩn hoá quốc tế</option>
+                  <option
+                    value="practical-science"
+                    data-cms-text="section2.t21"
+                  >Khoa học Thực hành</option>
+                  <option value="career-roadmap" data-cms-text="section2.t22">Coaching - Mentoring On Career Roadmap</option>
+                  <option value="mentorship" data-cms-text="section2.t23">Cơ hội cố vấn và hướng dẫn nghiên cứu</option>
+                  <option value="partnership" data-cms-text="section2.t24">Hợp tác và phát triển đối tác</option>
+                  <option value="other" data-cms-text="section2.t25">Các vấn đề khác</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="contact-message">
+                  <span data-cms-wrap="true" data-cms-text="section2.t26"
+                    >Chúng tôi có thể hỗ trợ bạn như thế nào?</span
+                  >
+                  <span aria-hidden="true">*</span></label
+                ><textarea
+                  id="contact-message"
+                  name="contact-message"
+                  rows="4"
+                  required=""
+                ></textarea>
+              </div>
+              <button class="button button-primary" type="submit">
+                <span data-cms-text="section2.t34" data-cms-wrap="true">Gửi yêu cầu tư vấn</span>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >arrow_forward</span
+                >
+              </button>
+              <p class="small">
+                <span data-cms-text="section2.t35" data-cms-wrap="true">Cam kết bảo mật: GSJ tôn trọng quyền riêng tư và cam kết bảo mật thông tin cá nhân mà bạn cung cấp.</span>
+                <a
+                  href="/vi/terms.html"
+                  data-cms-text="section2.t30"
+                  data-cms-link="section2.l3"
+                  >Xem điều khoản</a
+                >
+                <span data-cms-wrap="true" data-cms-text="section2.t29">.</span>
+              </p>
+              <p class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="section pale">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow" data-cms-text="section3.t1">GẦN BẠN HƠN</p>
+              <h2 data-cms-text="section3.t2">Ghé thăm văn phòng GSJ.</h2>
+            </div>
+          </div>
+          <div class="office-grid">
+            <article>
+              <span class="line-icon"
+                ><span class="material-symbols-outlined" aria-hidden="true"
+                  >location_on</span
+                ></span
+              >
+              <p class="eyebrow" data-cms-text="section3.t3">01</p>
+              <h3 data-cms-text="section3.t4">Hà Nội - Trụ sở</h3>
+              <p data-cms-text="section3.t5">Toà A, Imperia Garden, 203 Nguyễn Huy Tưởng, Thanh Xuân, Hà Nội</p>
+              <a
+                class="text-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Building%20A-Imperia%20Garden%20Building%2C%20203%20Nguyen%20Huy%20Tuong%2C%20Thanh%20Xuan%20Ward%2C%20Hanoi"
+                data-cms-link="section3.l1"
+              >
+                <span data-cms-wrap="true" data-cms-text="section3.t6"
+                  >Xem trên bản đồ</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >north_east</span
+                ></a
+              >
+            </article>
+            <article>
+              <span class="line-icon"
+                ><span class="material-symbols-outlined" aria-hidden="true"
+                  >location_on</span
+                ></span
+              >
+              <p class="eyebrow" data-cms-text="section3.t7">02</p>
+              <h3 data-cms-text="section3.t8">Hà Nội - Địa chỉ 2</h3>
+              <p data-cms-text="section3.t9">Nguyệt Quế 25-08, Vinhomes Harmony, Phúc Đồng, Long Biên, Hà Nội.</p>
+              <a
+                class="text-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Nguyet%20Que%2025-08%2C%20Vinhomes%20Harmony%2C%20Phuc%20Dong%2C%20Long%20Bien%2C%20Hanoi%2C%20Vietnam."
+                data-cms-link="section3.l2"
+              >
+                <span data-cms-wrap="true" data-cms-text="section3.t10"
+                  >Xem trên bản đồ</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >north_east</span
+                ></a
+              >
+            </article>
+            <article>
+              <span class="line-icon"
+                ><span class="material-symbols-outlined" aria-hidden="true"
+                  >location_on</span
+                ></span
+              >
+              <p class="eyebrow" data-cms-text="section3.t11">03</p>
+              <h3 data-cms-text="section3.t12">Văn phòng đại diện TP. Hồ Chí Minh</h3>
+              <p data-cms-text="section3.t13">36D Lương Định Của, Phường An Khánh, TP. Thủ Đức, TP. Hồ Chí Minh.</p>
+              <a
+                class="text-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.google.com/maps/search/?api=1&amp;query=36D%20Luong%20Dinh%20Cua%20Street%2C%20An%20Khanh%20Ward%2C%20Thu%20Duc%20City%2C%20Ho%20Chi%20Minh%20City%2C%20Vietnam."
+                data-cms-link="section3.l3"
+              >
+                <span data-cms-wrap="true" data-cms-text="section3.t14"
+                  >Xem trên bản đồ</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >north_east</span
+                ></a
+              >
+            </article>
+            <article>
+              <span class="line-icon"
+                ><span class="material-symbols-outlined" aria-hidden="true"
+                  >location_on</span
+                ></span
+              >
+              <p class="eyebrow" data-cms-text="section3.t15">04</p>
+              <h3 data-cms-text="section3.t16">Văn phòng đại diện TP. Đà Nẵng</h3>
+              <p data-cms-text="section3.t17">89-91 Đoàn Hữu Trưng, An Khê, Đà Nẵng.</p>
+              <a
+                class="text-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.google.com/maps/search/?api=1&amp;query=89-91%20Doan%20Huu%20Trung%20Street%2C%20An%20Khe%2C%20Da%20Nang%2C%20Vietnam."
+                data-cms-link="section3.l4"
+              >
+                <span data-cms-wrap="true" data-cms-text="section3.t18"
+                  >Xem trên bản đồ</span
+                >
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >north_east</span
+                ></a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a class="footer-logo" href="/vi/" data-cms-link="footer.l1"
+              ><img
+                src="/images/optimized/gsj_logo_new.webp"
+                alt="GSJ - Global Scholars Journey"
+                class=""
+                width="332"
+                height="160"
+                loading="lazy"
+                decoding="async"
+                data-cms-image="footer.i1"
+            /></a>
+            <h2 data-cms-text="footer.t1">Tiềm năng của bạn.<br />Một thế giới cơ hội.</h2>
+            <p data-cms-text="footer.t2">Đồng hành cùng thế hệ trẻ trên hành trình<br />trở thành công dân toàn cầu.</p>
+            <a
+              href="mailto:info@gsj.edu.vn"
+              data-cms-text="footer.t3"
+              data-cms-link="footer.l2"
+              >info@gsj.edu.vn</a
+            ><a
+              href="tel:0327326655"
+              data-cms-text="footer.t4"
+              data-cms-link="footer.l3"
+              >032 732 6655</a
+            >
+          </div>
+          <div class="footer-links">
+            <h3 data-cms-text="footer.t5">Khám phá GSJ</h3>
+            <a
+              href="/vi/about.html"
+              data-cms-text="footer.t6"
+              data-cms-link="footer.l4"
+              >Về chúng tôi</a
+            ><a
+              href="/vi/services.html"
+              data-cms-text="footer.t7"
+              data-cms-link="footer.l5"
+              >Chương trình</a
+            ><a
+              href="/vi/study-abroad.html"
+              data-cms-text="footer.t8"
+              data-cms-link="footer.l6"
+              >Du học</a
+            ><a
+              href="/vi/research.html"
+              data-cms-text="footer.t9"
+              data-cms-link="footer.l7"
+              >Nghiên cứu</a
+            ><a
+              href="/vi/become-mentor.html"
+              data-cms-text="footer.t10"
+              data-cms-link="footer.l8"
+              >Trở thành cố vấn</a
+            ><a
+              href="/vi/student-stories.html"
+              data-cms-text="footer.t11"
+              data-cms-link="footer.l9"
+              >Câu chuyện học viên</a
+            >
+          </div>
+          <div class="footer-links">
+            <h3 data-cms-text="footer.t29">Chương trình</h3>
+            <a data-cms-link="footer.l16" data-cms-text="footer.t30" href="/vi/study-abroad.html">Tư vấn du học GSJ</a>
+            <a data-cms-link="footer.l17" data-cms-text="footer.t31" href="/vi/research.html">Nghiên cứu khoa học chuyên sâu</a>
+            <a data-cms-link="footer.l18" data-cms-text="footer.t32" href="/vi/services.html#business">Huấn luyện &amp; đào tạo Kinh doanh - Khởi nghiệp</a>
+            <a data-cms-link="footer.l19" data-cms-text="footer.t33" href="/vi/contact.html#consultation">Đăng ký ngay</a>
+          </div>
+          <div class="footer-links">
+            <h3 data-cms-text="footer.t12">Kết nối với GSJ</h3>
+            <a
+              href="/vi/contact.html"
+              data-cms-text="footer.t13"
+              data-cms-link="footer.l10"
+              >Đặt lịch tư vấn</a
+            ><a
+              href="/vi/questions.html"
+              data-cms-text="footer.t14"
+              data-cms-link="footer.l11"
+              >Câu hỏi &amp; hỗ trợ</a
+            ><a
+              href="https://www.facebook.com/hocvienkhoahocgsj"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cms-text="footer.t15"
+              data-cms-link="footer.l12"
+              >Facebook ↗</a
+            ><a
+              href="https://www.tiktok.com/@gsj.education"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cms-text="footer.t16"
+              data-cms-link="footer.l13"
+              >TikTok ↗</a
+            ><a
+              href="https://www.youtube.com/@gsj-hocviensangtaokhoahoc"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cms-text="footer.t17"
+              data-cms-link="footer.l14"
+              >YouTube ↗</a
+            >
+          </div>
+        </div>
+        <div class="footer-offices">
+          <div>
+            <h3 data-cms-text="footer.t18">Hà Nội - Trụ sở</h3>
+            <p data-cms-text="footer.t19">Toà A, Imperia Garden, 203 Nguyễn Huy Tưởng, Thanh Xuân, Hà Nội</p>
+          </div>
+          <div>
+            <h3 data-cms-text="footer.t20">Hà Nội - Địa chỉ 2</h3>
+            <p data-cms-text="footer.t21">Nguyệt Quế 25-08, Vinhomes Harmony, Phúc Đồng, Long Biên, Hà Nội.</p>
+          </div>
+          <div>
+            <h3 data-cms-text="footer.t22">Văn phòng đại diện TP. Hồ Chí Minh</h3>
+            <p data-cms-text="footer.t23">36D Lương Định Của, Phường An Khánh, TP. Thủ Đức, TP. Hồ Chí Minh.</p>
+          </div>
+          <div>
+            <h3 data-cms-text="footer.t24">Văn phòng đại diện TP. Đà Nẵng</h3>
+            <p data-cms-text="footer.t25">89-91 Đoàn Hữu Trưng, An Khê, Đà Nẵng.</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span data-cms-text="footer.t26"
+            >© 2026 GSJ. Bảo lưu mọi quyền.</span
+          ><a
+            href="/vi/terms.html"
+            data-cms-text="footer.t27"
+            data-cms-link="footer.l15"
+            >Điều khoản dịch vụ</a
+          ><span data-cms-text="footer.t28">Global Scholars Journey</span>
+        </div>
+      </div>
+    </footer>
+    <button class="back-top icon-button" aria-label="Lên đầu trang">
+      <span class="material-symbols-outlined" aria-hidden="true"
+        >arrow_upward</span
+      >
+    </button>
+    <div
+      id="form-status"
+      class="form-status"
+      role="status"
+      aria-live="polite"
+      hidden=""
+    ></div>
+  </body>
+</html>

@@ -1,5 +1,6 @@
 /* Shared, dependency-free interactions for the GSJ static website. */
 document.addEventListener("DOMContentLoaded", () => {
+  const locale = document.documentElement?.lang === "vi" ? "vi-VN" : "en-US";
   const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
   const reducedMotion = () => motionPreference.matches;
   const header = document.querySelector(".site-header");
@@ -202,23 +203,23 @@ document.addEventListener("DOMContentLoaded", () => {
           const started = performance.now();
           const render = (now) => {
             const copy = element.dataset.cmsCountText;
-            const numeric = copy?.match(/^([\d,]+)(\+?)$/);
+            const numeric = copy?.match(/^([\d.,]+)(\+?)$/);
             if (copy !== undefined && !numeric) {
               element.textContent = copy;
               element.dataset.counterRunning = "false";
               return;
             }
             const target = numeric
-              ? Number(numeric[1].replaceAll(",", ""))
+              ? Number(numeric[1].replace(/[.,]/g, ""))
               : Number(element.dataset.count);
             const suffix = numeric ? numeric[2] : "+";
             const position = Math.min((now - started) / 1000, 1);
             const value = Math.round(target * (1 - (1 - position) ** 3));
-            element.textContent = value.toLocaleString("en-US") + suffix;
+            element.textContent = value.toLocaleString(locale) + suffix;
             if (position < 1 && !reducedMotion()) requestAnimationFrame(render);
             else {
               element.textContent =
-                copy ?? target.toLocaleString("en-US") + suffix;
+                copy ?? target.toLocaleString(locale) + suffix;
               element.dataset.counterRunning = "false";
             }
           };

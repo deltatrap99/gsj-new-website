@@ -9,7 +9,8 @@
     "cms:sanity": "npm --prefix studio run dev",
     "cms:strapi": "npm --prefix cms run develop",
     "cms:export-strapi": "node scripts/export-strapi-for-sanity.cjs",
-    "check": "node scripts/check-site.mjs && node scripts/check-forms.mjs && node scripts/check-cms.mjs && node scripts/check-cms-client.mjs && node scripts/check-sanity.mjs"
+    "build:vi": "node scripts/build-vi.mjs",
+    "check": "node scripts/check-site.mjs && node scripts/check-forms.mjs && node scripts/check-cms.mjs && node scripts/check-cms-client.mjs && node scripts/check-sanity.mjs && node scripts/build-vi.mjs --check"
   },
   "devDependencies": {
     "cheerio": "1.1.2"
