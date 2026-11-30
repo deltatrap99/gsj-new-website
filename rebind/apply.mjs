@@ -17,9 +17,10 @@ for (const d of plan.docs) tx.createOrReplace(d);
 const res = await tx.commit({visibility: 'sync'});
 console.log('Committed transaction', res.transactionId);
 const after = await client.fetch('*[_id in $ids]', {ids});
+const stable = (v) => Array.isArray(v) ? v.map(stable) : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).sort().map((k) => [k, stable(v[k])])) : v;
 let bad = 0;
 for (const d of plan.docs) {
   const a = after.find((x) => x._id === d._id);
-  if (JSON.stringify(a.sections) !== JSON.stringify(d.sections) || a.seoTitle !== d.seoTitle || a.seoDescription !== d.seoDescription) { bad++; console.error('MISMATCH', d._id); }
+  if (JSON.stringify(stable(a.sections)) !== JSON.stringify(stable(d.sections)) || a.seoTitle !== d.seoTitle || a.seoDescription !== d.seoDescription) { bad++; console.error('MISMATCH', d._id); }
 }
 console.log(bad ? `VERIFY FAILED (${bad})` : `VERIFY OK: ${plan.docs.length} documents match the plan.`);
