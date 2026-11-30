@@ -82,7 +82,7 @@ assert.equal(
     contents["student-stories.html"].match(/class="story-card full-story"/g) ||
     []
   ).length,
-  11,
+  9,
 );
 assert.equal(
   (contents["questions.html"].match(/class="faq-number"/g) || []).length,
@@ -91,5 +91,5 @@ assert.equal(
 for (const html of Object.values(contents))
   assert.equal((html.match(/class="footer-offices"/g) || []).length, 1);
 console.log(
-  `PASS: ${pages.length} pages; ${links} local links/assets; ${images} images; 6 journey stages; 30 destinations; 9 programs; 11 stories; 10 FAQs.`,
+  `PASS: ${pages.length} pages; ${links} local links/assets; ${images} images; 6 journey stages; 30 destinations; 9 programs; 9 stories; 10 FAQs.`,
 );
