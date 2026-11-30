@@ -12,8 +12,8 @@ const {
 const seed = JSON.parse(await readFile("cms/seed/website.json", "utf8"));
 assert.equal(seed.pages.length, 10);
 // Headings that still carry their original CMS key. Copy revised from the
-// "SỬA WEBSITE" sheet (Nov 2026) was deliberately unbound from the CMS, so
-// published Sanity text cannot overwrite it; see README "CMS bindings".
+// "SỬA WEBSITE" sheet (Nov 2026) was re-bound on 2026-11-30 under new keys
+// (next free index per section) after Sanity was updated with the same copy.
 const expectedHeadings = {
   home: {
     "section3.t2": "More than academic excellence,",
@@ -49,9 +49,9 @@ for (const [file, slug] of [...pages, ["mentors.html", "become-mentor"]]) {
       `${file}: CMS seed uses the same punctuation`,
     );
   }
-  // Every key left in the HTML must be a known, unique CMS key of the right
-  // kind. Keys may be removed (unbound edited copy) but never invented or
-  // re-numbered, so published CMS content can only reach its original element.
+  // Every key in the HTML must be a known, unique CMS key of the right kind.
+  // Existing keys are never re-numbered; new elements get the next free index
+  // in their section, so published CMS content only reaches its own element.
   const byCode = new Map(expected.map((item) => [item.code, item.kind]));
   for (const kind of ["text", "image", "link"]) {
     const seen = new Set();
