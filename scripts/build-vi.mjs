@@ -34,7 +34,8 @@ const urlAttrs = ["href", "src", "poster", "action"];
 // Page links stay inside /vi/; everything else that is relative is a root asset.
 const viUrl = (value) => {
   if (!value || /^(?:[a-z][a-z0-9+.-]*:|\/\/|\/|#)/i.test(value)) return value;
-  const [path, rest = ""] = value.split(/(?=[?#])/);
+  const cut = value.search(/[?#]/);
+  const [path, rest] = cut < 0 ? [value, ""] : [value.slice(0, cut), value.slice(cut)];
   if (pages.includes(path))
     return (path === "index.html" ? "/vi/" : "/vi/" + path) + rest;
   return "/" + value;
