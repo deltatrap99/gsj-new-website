@@ -742,6 +742,11 @@ summary {
   display: block;
   margin-top: 4px;
 }
+/* CMS text wrappers inside a stat label stay inline. */
+.stats-strip span > [data-cms-wrap] {
+  display: inline;
+  margin-top: 0;
+}
 .ink .stats-strip strong {
   color: white;
 }
